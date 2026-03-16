@@ -1,0 +1,237 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Read More - BloodCare</title>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+            font-family: "Segoe UI", Arial, sans-serif;
+        }
+
+        body {
+            background: #a8cfe3;
+            min-height: 100vh;
+            padding: 20px;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+        }
+
+        .outer-box {
+            width: 100%;
+            max-width: 1100px;
+            padding: 20px;
+            border-radius: 28px;
+            background: #a8cfe3;
+        }
+
+        .main-box {
+            background: #dfeef7;
+            border-radius: 16px;
+            padding: 35px;
+            position: relative;
+            overflow: hidden;
+            box-shadow: 0 10px 25px rgba(0, 0, 0, 0.08);
+        }
+
+        .main-box::before {
+            content: "";
+            position: absolute;
+            width: 450px;
+            height: 450px;
+            border-radius: 50%;
+            background: rgba(255,255,255,0.45);
+            top: -120px;
+            left: -120px;
+        }
+
+        .content {
+            position: relative;
+            z-index: 2;
+        }
+
+        .top-bar {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            flex-wrap: wrap;
+            gap: 10px;
+            margin-bottom: 25px;
+        }
+
+        .title {
+            font-size: 34px;
+            font-weight: 800;
+            color: #c71f32;
+            letter-spacing: 1px;
+        }
+
+        .home-link {
+            text-decoration: none;
+            background: #acd4eb;
+            color: white;
+            padding: 10px 18px;
+            border-radius: 10px;
+            font-size: 14px;
+            font-weight: 600;
+            transition: 0.3s;
+        }
+
+        .home-link:hover {
+            background: #95c8e4;
+        }
+
+        .hero-card {
+            background: rgba(255,255,255,0.82);
+            border-radius: 18px;
+            padding: 28px;
+            margin-bottom: 20px;
+            box-shadow: 0 6px 18px rgba(0,0,0,0.06);
+        }
+
+        .hero-card h2 {
+            color: #c71f32;
+            font-size: 28px;
+            margin-bottom: 12px;
+        }
+
+        .hero-card p {
+            color: #4f5f6a;
+            font-size: 16px;
+            line-height: 1.8;
+        }
+
+        .info-grid {
+            display: grid;
+            grid-template-columns: repeat(2, 1fr);
+            gap: 18px;
+        }
+
+        .info-box {
+            background: rgba(255,255,255,0.82);
+            border-radius: 18px;
+            padding: 22px;
+            box-shadow: 0 6px 18px rgba(0,0,0,0.06);
+            border-left: 5px solid #c71f32;
+        }
+
+        .info-box h3 {
+            color: #c71f32;
+            font-size: 21px;
+            margin-bottom: 10px;
+        }
+
+        .info-box p {
+            color: #4f5f6a;
+            font-size: 15px;
+            line-height: 1.7;
+        }
+
+        .quote-box {
+            margin-top: 20px;
+            background: linear-gradient(135deg, #c71f32, #e44d5e);
+            color: white;
+            border-radius: 18px;
+            padding: 24px;
+            text-align: center;
+            box-shadow: 0 8px 20px rgba(199, 31, 50, 0.25);
+        }
+
+        .quote-box h3 {
+            font-size: 24px;
+            margin-bottom: 10px;
+        }
+
+        .quote-box p {
+            font-size: 16px;
+            line-height: 1.7;
+        }
+
+        @media (max-width: 768px) {
+            .main-box {
+                padding: 24px;
+            }
+
+            .title {
+                font-size: 28px;
+            }
+
+            .hero-card h2 {
+                font-size: 24px;
+            }
+
+            .info-grid {
+                grid-template-columns: 1fr;
+            }
+        }
+    </style>
+</head>
+<body>
+    <div class="outer-box">
+        <div class="main-box">
+            <div class="content">
+                <div class="top-bar">
+                    <div class="title">READ MORE</div>
+                    <a href="index.html" class="home-link">Back to Home</a>
+                </div>
+
+                <div class="hero-card">
+                    <h2>Every Drop Tells a Story</h2>
+                    <p>
+                        BloodCare is more than just a management system. It is a bridge between hope and help. 
+                        In emergency situations, the availability of the right blood group at the right time can save a life. 
+                        Our system is designed to make donor registration, blood requests, donor search, and blood stock management 
+                        simple, organized, and efficient.
+                    </p>
+                </div>
+
+                <div class="info-grid">
+                    <div class="info-box">
+                        <h3>Our Vision</h3>
+                        <p>
+                            To create a reliable and user-friendly platform that connects donors, patients, and blood banks
+                            in a meaningful way, making blood availability faster and easier during critical situations.
+                        </p>
+                    </div>
+
+                    <div class="info-box">
+                        <h3>Why BloodCare Matters</h3>
+                        <p>
+                            In hospitals and emergency care, delays in finding blood can be dangerous. BloodCare helps reduce
+                            that delay by keeping donor details and stock records properly managed in one place.
+                        </p>
+                    </div>
+
+                    <div class="info-box">
+                        <h3>What This System Does</h3>
+                        <p>
+                            BloodCare allows users to register donors, request blood, search for donors by blood group,
+                            and view available blood stock. It brings all essential blood bank operations together in a single system.
+                        </p>
+                    </div>
+
+                    <div class="info-box">
+                        <h3>A Small System with a Big Purpose</h3>
+                        <p>
+                            Even though this project is academic in nature, its purpose is socially meaningful. It represents
+                            care, responsibility, and the importance of technology in solving real-life healthcare needs.
+                        </p>
+                    </div>
+                </div>
+
+                <div class="quote-box">
+                    <h3>“Donate Blood, Save Lives”</h3>
+                    <p>
+                        A single donation can become someone’s second chance at life. BloodCare is built with the idea that
+                        technology should not only manage data, but also support humanity.
+                    </p>
+                </div>
+            </div>
+        </div>
+    </div>
+</body>
+</html>
